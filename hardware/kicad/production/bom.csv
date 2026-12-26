@@ -1,0 +1,10 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+ATGM336H1,ATGM336H,1,~,
+BMI160,BMI160-pack1,1,~,
+C1,C_Radial_D5.0mm_H11.0mm_P2.00mm,1,100uF,
+J1,PinHeader_1x06_P2.54mm_Vertical,1,Sd card,
+J4,PinHeader_2x06_P2.54mm_Vertical,1,Conn_02x06_Odd_Even,
+MINI560,Mini560,1,~,
+SHT40,SHT40,1,~,
+U1,XCVR_ESP32-S3-DEVKIT-LIPO,1,ESP32-S3-DEVKITC-1-N16R8V,
+U2,MODULE_INA219,1,INA219,
