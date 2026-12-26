@@ -1,0 +1,2588 @@
+(export
+	(version "E")
+	(design
+		(source "/home/vien/Desktop/Mu_Bao_Ho_SPI_duoi/Mu_Bao_Ho_SPI_duoi.kicad_sch")
+		(date "2026-11-24T14:58:03")
+		(tool "Eeschema 10.0.8-10.0.8~ubuntu26.04.1")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "ATGM336H1")
+			(value "~")
+			(footprint "ATGM336H:ATGM336H")
+			(fields
+				(field
+					(name "Footprint") "ATGM336H:ATGM336H")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "ATGM336H")
+				(part "ATGM336H")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "14626f74-eaef-4c64-b935-9bdd25de6a04")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "BMI160")
+			(value "~")
+			(footprint "BMI160:BMI160-pack1")
+			(fields
+				(field
+					(name "Footprint") "BMI160:BMI160-pack1")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "BMI160")
+				(part "BMI160-module")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "1e75cf1a-5ac3-44df-8e26-04acb33bbad0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "100uF")
+			(footprint "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm")
+			(description "capacitor, small US symbol")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "capacitor, small US symbol")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Small_US")
+				(description "capacitor, small US symbol")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b4d3dfa4-9f54-4e34-9ef3-1577737c1b1e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "Sd card")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x06, script generated")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x06, script generated")
+			)
+			(libsource
+				(lib "Connector")
+				(part "Conn_01x06_Pin")
+				(description "Generic connector, single row, 01x06, script generated")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f77496a5-cbfc-46b8-95db-1b5c65789d0f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "Conn_02x06_Odd_Even")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical")
+			(description "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_02x06_Odd_Even")
+				(description "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ee517ace-5b77-4aa5-8cc2-f552b48c3baa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Mini560")
+			(value "~")
+			(footprint "Mini560:Mini560")
+			(fields
+				(field
+					(name "Footprint") "Mini560:Mini560")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Mini560")
+				(part "Mini560")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0bddf93b-d4bd-420a-a51c-46f380c1e210")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "SHT40")
+			(value "~")
+			(footprint "SHT40:SHT40")
+			(fields
+				(field
+					(name "Footprint") "SHT40:SHT40")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "SHT40")
+				(part "SHT40")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5f5b0123-2095-4246-a4ed-fd256ecaef45")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "ESP32-S3-DEVKITC-1-N16R8V")
+			(footprint "ESP32-S3-DEVKIT-LIPO:XCVR_ESP32-S3-DEVKIT-LIPO")
+			(description "Development Boards & Kits - Wireless Gen-Purpose Dev Board, embeds ESP32-S3-WROOM-2-N16R8V, 16 MB Octal Flash, 8 MB Octal PSRAM, with Pin Header")
+			(fields
+				(field
+					(name "MF") "Espressif Systems")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.39mm")
+				(field
+					(name "CREATOR") "RODRIGO")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N16R8V/Espressif+Systems/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "Manufacturer Recommendations")
+				(field
+					(name "PARTREV") "1.1")
+				(field
+					(name "VERIFIER")
+				)
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N16R8V/Espressif+Systems/view-part/?ref=snap")
+				(field
+					(name "MP") "ESP32-S3-DEVKITC-1-N16R8V")
+				(field
+					(name "Purchase-URL") "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=12189966&manufacturer=Espressif Systems&part_name=ESP32-S3-DEVKITC-1-N16R8V&search_term=esp32-s3")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "MANUFACTURER") "Espressif Systems")
+				(field
+					(name "Footprint") "ESP32-S3-DEVKIT-LIPO:XCVR_ESP32-S3-DEVKIT-LIPO")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Development Boards & Kits - Wireless Gen-Purpose Dev Board, embeds ESP32-S3-WROOM-2-N16R8V, 16 MB Octal Flash, 8 MB Octal PSRAM, with Pin Header")
+			)
+			(libsource
+				(lib "ESP32-S3-DEVKITC-1-N16R8V")
+				(part "ESP32-S3-DEVKITC-1-N16R8V")
+				(description "Development Boards & Kits - Wireless Gen-Purpose Dev Board, embeds ESP32-S3-WROOM-2-N16R8V, 16 MB Octal Flash, 8 MB Octal PSRAM, with Pin Header")
+			)
+			(property
+				(name "MF")
+				(value "Espressif Systems")
+			)
+			(property
+				(name "MAXIMUM_PACKAGE_HEIGHT")
+				(value "7.39mm")
+			)
+			(property
+				(name "CREATOR")
+				(value "RODRIGO")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Package")
+				(value "None")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N16R8V/Espressif+Systems/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "Manufacturer Recommendations")
+			)
+			(property
+				(name "PARTREV")
+				(value "1.1")
+			)
+			(property
+				(name "VERIFIER")
+				(value "")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N16R8V/Espressif+Systems/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "ESP32-S3-DEVKITC-1-N16R8V")
+			)
+			(property
+				(name "Purchase-URL")
+				(value "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=12189966&manufacturer=Espressif Systems&part_name=ESP32-S3-DEVKITC-1-N16R8V&search_term=esp32-s3")
+			)
+			(property
+				(name "Availability")
+				(value "Not in stock")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "Espressif Systems")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f506a77c-c473-41de-9621-2f15cba6826e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "J1_3")
+						)
+						(pin
+							(num "J3_14")
+						)
+						(pin
+							(num "J3_4")
+						)
+						(pin
+							(num "J3_5")
+						)
+						(pin
+							(num "J1_13")
+						)
+						(pin
+							(num "J1_4")
+						)
+						(pin
+							(num "J1_5")
+						)
+						(pin
+							(num "J1_6")
+						)
+						(pin
+							(num "J1_7")
+						)
+						(pin
+							(num "J1_12")
+						)
+						(pin
+							(num "J1_15")
+						)
+						(pin
+							(num "J1_16")
+						)
+						(pin
+							(num "J1_17")
+						)
+						(pin
+							(num "J1_18")
+						)
+						(pin
+							(num "J1_19")
+						)
+						(pin
+							(num "J1_20")
+						)
+						(pin
+							(num "J1_8")
+						)
+						(pin
+							(num "J1_9")
+						)
+						(pin
+							(num "J1_10")
+						)
+						(pin
+							(num "J1_11")
+						)
+						(pin
+							(num "J3_18")
+						)
+						(pin
+							(num "J1_21")
+						)
+						(pin
+							(num "J1_2")
+						)
+						(pin
+							(num "J1_1")
+						)
+						(pin
+							(num "J3_13")
+						)
+						(pin
+							(num "J3_12")
+						)
+						(pin
+							(num "J3_11")
+						)
+						(pin
+							(num "J3_10")
+						)
+						(pin
+							(num "J3_15")
+						)
+						(pin
+							(num "J1_14")
+						)
+						(pin
+							(num "J3_17")
+						)
+						(pin
+							(num "J3_16")
+						)
+						(pin
+							(num "J3_9")
+						)
+						(pin
+							(num "J3_8")
+						)
+						(pin
+							(num "J3_7")
+						)
+						(pin
+							(num "J3_6")
+						)
+						(pin
+							(num "J3_2")
+						)
+						(pin
+							(num "J3_3")
+						)
+						(pin
+							(num "J3_20")
+						)
+						(pin
+							(num "J3_19")
+						)
+						(pin
+							(num "J3_21")
+						)
+						(pin
+							(num "J3_22")
+						)
+						(pin
+							(num "J3_1")
+						)
+						(pin
+							(num "J1_22")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "INA219")
+			(footprint "INA219:MODULE_INA219")
+			(description "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max | Adafruit Industries 904")
+			(fields
+				(field
+					(name "MF") "Adafruit Industries")
+				(field
+					(name "CREATOR") "ANA")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Package") "NON-STANDARD-8 ADAFRUIT")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/INA219%20High%20Side%20DC%20Current%20Sensor%20Breakout%20-%2026V%20%C2%B13.2A%20Max%20-%20STEMMA%20QT/Adafruit+Industries/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "Manufacturer Recommendations")
+				(field
+					(name "PARTREV") "C")
+				(field
+					(name "VERIFIER")
+				)
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/INA219%20High%20Side%20DC%20Current%20Sensor%20Breakout%20-%2026V%20%C2%B13.2A%20Max%20-%20STEMMA%20QT/Adafruit+Industries/view-part/?ref=snap")
+				(field
+					(name "MP") "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max - STEMMA QT")
+				(field
+					(name "MANUFACTURER") "Adafruit Industries LLC")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "SNAPEDA_PN") "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max - STEMMA QT")
+				(field
+					(name "Footprint") "INA219:MODULE_INA219")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max | Adafruit Industries 904")
+			)
+			(libsource
+				(lib "INA219")
+				(part "INA219")
+				(description "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max | Adafruit Industries 904")
+			)
+			(property
+				(name "MF")
+				(value "Adafruit Industries")
+			)
+			(property
+				(name "CREATOR")
+				(value "ANA")
+			)
+			(property
+				(name "Price")
+				(value "None")
+			)
+			(property
+				(name "Package")
+				(value "NON-STANDARD-8 ADAFRUIT")
+			)
+			(property
+				(name "Check_prices")
+				(value "https://www.snapeda.com/parts/INA219%20High%20Side%20DC%20Current%20Sensor%20Breakout%20-%2026V%20%C2%B13.2A%20Max%20-%20STEMMA%20QT/Adafruit+Industries/view-part/?ref=eda")
+			)
+			(property
+				(name "STANDARD")
+				(value "Manufacturer Recommendations")
+			)
+			(property
+				(name "PARTREV")
+				(value "C")
+			)
+			(property
+				(name "VERIFIER")
+				(value "")
+			)
+			(property
+				(name "SnapEDA_Link")
+				(value "https://www.snapeda.com/parts/INA219%20High%20Side%20DC%20Current%20Sensor%20Breakout%20-%2026V%20%C2%B13.2A%20Max%20-%20STEMMA%20QT/Adafruit+Industries/view-part/?ref=snap")
+			)
+			(property
+				(name "MP")
+				(value "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max - STEMMA QT")
+			)
+			(property
+				(name "MANUFACTURER")
+				(value "Adafruit Industries LLC")
+			)
+			(property
+				(name "Availability")
+				(value "Not in stock")
+			)
+			(property
+				(name "SNAPEDA_PN")
+				(value "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max - STEMMA QT")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "Mu_Bao_Ho_SPI_duoi.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ac0e1d45-ec7e-43c3-b9f7-97eb57e22263")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "VIN+")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "VIN-")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "SH1")
+						)
+						(pin
+							(num "SH2")
+						)
+						(pin
+							(num "SH3")
+						)
+						(pin
+							(num "SH4")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "ATGM336H")
+			(part "ATGM336H")
+			(fields
+				(field
+					(name "Reference") "ATGM336H")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VCC")
+					(type "free")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "free")
+				)
+				(pin
+					(num "3")
+					(name "TX")
+					(type "free")
+				)
+				(pin
+					(num "4")
+					(name "RX")
+					(type "free")
+				)
+				(pin
+					(num "5")
+					(name "PPS")
+					(type "free")
+				)
+			)
+		)
+		(libpart
+			(lib "BMI160")
+			(part "BMI160-module")
+			(fields
+				(field
+					(name "Reference") "BMI160")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VIN")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "GND")
+					(type "power_out")
+				)
+				(pin
+					(num "4")
+					(name "SCL")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "CS")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "SAO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "OCS")
+					(type "input")
+				)
+				(pin
+					(num "9")
+					(name "INT2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "INT1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "SCX")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "SDX")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "Conn_01x06_Pin")
+			(description "Generic connector, single row, 01x06, script generated")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x06_Pin")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x06, script generated")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_02x06_Odd_Even")
+			(description "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_2x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_02x06_Odd_Even")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "Pin_11")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "Pin_12")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Small_US")
+			(description "capacitor, small US symbol")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Small_US")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "capacitor, small US symbol")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "ESP32-S3-DEVKITC-1-N16R8V")
+			(part "ESP32-S3-DEVKITC-1-N16R8V")
+			(description "Development Boards & Kits - Wireless Gen-Purpose Dev Board, embeds ESP32-S3-WROOM-2-N16R8V, 16 MB Octal Flash, 8 MB Octal PSRAM, with Pin Header")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "ESP32-S3-DEVKITC-1-N16R8V")
+				(field
+					(name "Footprint") "ESP32-S3-DEVKITC-1-N16R8V:XCVR_ESP32-S3-DEVKITC-1-N16R8V")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Development Boards & Kits - Wireless Gen-Purpose Dev Board, embeds ESP32-S3-WROOM-2-N16R8V, 16 MB Octal Flash, 8 MB Octal PSRAM, with Pin Header")
+				(field
+					(name "MF") "Espressif Systems")
+				(field
+					(name "MAXIMUM_PACKAGE_HEIGHT") "7.39mm")
+				(field
+					(name "CREATOR") "RODRIGO")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Package") "None")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N16R8V/Espressif+Systems/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "Manufacturer Recommendations")
+				(field
+					(name "PARTREV") "1.1")
+				(field
+					(name "VERIFIER")
+				)
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/ESP32-S3-DEVKITC-1-N16R8V/Espressif+Systems/view-part/?ref=snap")
+				(field
+					(name "MP") "ESP32-S3-DEVKITC-1-N16R8V")
+				(field
+					(name "Purchase-URL") "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=12189966&manufacturer=Espressif Systems&part_name=ESP32-S3-DEVKITC-1-N16R8V&search_term=esp32-s3")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "MANUFACTURER") "Espressif Systems")
+			)
+			(pins
+				(pin
+					(num "J1_1")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "J1_2")
+					(name "3V3")
+					(type "power_in")
+				)
+				(pin
+					(num "J1_3")
+					(name "RST")
+					(type "input")
+				)
+				(pin
+					(num "J1_4")
+					(name "GPIO4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_5")
+					(name "GPIO5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_6")
+					(name "GPIO6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_7")
+					(name "GPIO7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_8")
+					(name "GPIO15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_9")
+					(name "GPIO16")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_10")
+					(name "GPIO17")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_11")
+					(name "GPIO18")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_12")
+					(name "GPIO8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_13")
+					(name "GPIO3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_14")
+					(name "GPIO46")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_15")
+					(name "GPIO9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_16")
+					(name "GPIO10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_17")
+					(name "GPIO11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_18")
+					(name "GPIO12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_19")
+					(name "GPIO13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_20")
+					(name "GPIO14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J1_21")
+					(name "5V0")
+					(type "power_in")
+				)
+				(pin
+					(num "J1_22")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "J3_1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "J3_2")
+					(name "U0TXD/GPIO43")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_3")
+					(name "U0RXD/GPIO44")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_4")
+					(name "GPIO1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_5")
+					(name "GPIO2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_6")
+					(name "MTMS/GPIO42")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_7")
+					(name "MTDI/GPIO41")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_8")
+					(name "MTDO/GPIO40")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_9")
+					(name "MTCK/GPIO39")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_10")
+					(name "GPIO38")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_11")
+					(name "GPIO37")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_12")
+					(name "GPIO36")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_13")
+					(name "GPIO35")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_14")
+					(name "GPIO0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_15")
+					(name "GPIO45")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_16")
+					(name "GPIO48")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_17")
+					(name "GPIO47")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_18")
+					(name "GPIO21")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_19")
+					(name "USB_D+/GPIO20")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_20")
+					(name "USB_D-/GPIO19")
+					(type "bidirectional")
+				)
+				(pin
+					(num "J3_21")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "J3_22")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "INA219")
+			(part "INA219")
+			(description "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max | Adafruit Industries 904")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "INA219")
+				(field
+					(name "Footprint") "INA219:MODULE_INA219")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max | Adafruit Industries 904")
+				(field
+					(name "MF") "Adafruit Industries")
+				(field
+					(name "CREATOR") "ANA")
+				(field
+					(name "Price") "None")
+				(field
+					(name "Package") "NON-STANDARD-8 ADAFRUIT")
+				(field
+					(name "Check_prices") "https://www.snapeda.com/parts/INA219%20High%20Side%20DC%20Current%20Sensor%20Breakout%20-%2026V%20%C2%B13.2A%20Max%20-%20STEMMA%20QT/Adafruit+Industries/view-part/?ref=eda")
+				(field
+					(name "STANDARD") "Manufacturer Recommendations")
+				(field
+					(name "PARTREV") "C")
+				(field
+					(name "VERIFIER")
+				)
+				(field
+					(name "SnapEDA_Link") "https://www.snapeda.com/parts/INA219%20High%20Side%20DC%20Current%20Sensor%20Breakout%20-%2026V%20%C2%B13.2A%20Max%20-%20STEMMA%20QT/Adafruit+Industries/view-part/?ref=snap")
+				(field
+					(name "MP") "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max - STEMMA QT")
+				(field
+					(name "MANUFACTURER") "Adafruit Industries LLC")
+				(field
+					(name "Availability") "Not in stock")
+				(field
+					(name "SNAPEDA_PN") "INA219 High Side DC Current Sensor Breakout - 26V ±3.2A Max - STEMMA QT")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "SCL")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "VIN-")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "VIN+")
+					(type "input")
+				)
+				(pin
+					(num "SH1")
+					(name "SHIELD")
+					(type "passive")
+				)
+				(pin
+					(num "SH2")
+					(name "SHIELD")
+					(type "passive")
+				)
+				(pin
+					(num "SH3")
+					(name "SHIELD")
+					(type "passive")
+				)
+				(pin
+					(num "SH4")
+					(name "SHIELD")
+					(type "passive")
+				)
+				(pin
+					(num "VIN+")
+					(name "VIN+")
+					(type "input")
+				)
+				(pin
+					(num "VIN-")
+					(name "VIN-")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Mini560")
+			(part "Mini560")
+			(fields
+				(field
+					(name "Reference") "Mini560")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Out+")
+					(type "power_out")
+				)
+				(pin
+					(num "2")
+					(name "Out-")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "In+")
+					(type "power_in")
+				)
+				(pin
+					(num "4")
+					(name "In-")
+					(type "power_out")
+				)
+			)
+		)
+		(libpart
+			(lib "SHT40")
+			(part "SHT40")
+			(fields
+				(field
+					(name "Reference") "SHT40")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VIN")
+					(type "free")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "free")
+				)
+				(pin
+					(num "3")
+					(name "SCL")
+					(type "free")
+				)
+				(pin
+					(num "4")
+					(name "SDA")
+					(type "free")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "ATGM336H")
+			(uri "/home/vien/Desktop/MuBaoHo/ATGM336H.pretty/ATGM336H.kicad_sym")
+		)
+		(library
+			(logical "BMI160")
+			(uri "/mnt/data_ssd/old_data/Kicad/main_robot/BMI160.pretty/BMI160.kicad_sym")
+		)
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "ESP32-S3-DEVKITC-1-N16R8V")
+			(uri "/home/vien/Downloads/ESP32-S3-DEVKITC-1-N16R8V/ESP32-S3-DEVKITC-1-N16R8V.kicad_sym")
+		)
+		(library
+			(logical "INA219")
+			(uri "/home/vien/Downloads/INA219/INA219.kicad_sym")
+		)
+		(library
+			(logical "Mini560")
+			(uri "/mnt/data_ssd/old_data/Kicad/main_robot/Mini560.pretty/Mini560.kicad_sym")
+		)
+		(library
+			(logical "SHT40")
+			(uri "${KIPRJMOD}/SHT40.pretty/SHT40.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/5V")
+			(class "Default")
+			(node
+				(ref "ATGM336H1")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "free")
+			)
+			(node
+				(ref "BMI160")
+				(pin "1")
+				(pinfunction "VIN_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "Mini560")
+				(pin "1")
+				(pinfunction "Out+_1")
+				(pintype "power_out")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_21")
+				(pinfunction "5V0_J1_21")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "2")
+			(name "/CS1")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "6")
+				(pinfunction "CS_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_11")
+				(pinfunction "GPIO18_J1_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "3")
+			(name "/CS2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_8")
+				(pinfunction "GPIO15_J1_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "4")
+			(name "/GPIO1")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_4")
+				(pinfunction "GPIO1_J3_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "5")
+			(name "/GPIO2")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "10")
+				(pinfunction "INT1_10")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U1")
+				(pin "J3_5")
+				(pinfunction "GPIO2_J3_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "6")
+			(name "/GPIO4")
+			(class "Default")
+			(node
+				(ref "SHT40")
+				(pin "3")
+				(pinfunction "SCL_3")
+				(pintype "free")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_4")
+				(pinfunction "GPIO4_J1_4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "SCL_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "7")
+			(name "/GPIO5")
+			(class "Default")
+			(node
+				(ref "SHT40")
+				(pin "4")
+				(pinfunction "SDA_4")
+				(pintype "free")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_5")
+				(pinfunction "GPIO5_J1_5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "SDA_4")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "/GPIO6")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J1_6")
+				(pinfunction "GPIO6_J1_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "/GPIO7")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J1_7")
+				(pinfunction "GPIO7_J1_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "/GPIO8")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "7")
+				(pinfunction "SAO_7")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_12")
+				(pinfunction "GPIO8_J1_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "/GPIO9")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_15")
+				(pinfunction "GPIO9_J1_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "/GPIO10")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_16")
+				(pinfunction "GPIO10_J1_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "/GPIO11")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_17")
+				(pinfunction "GPIO11_J1_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "/GPIO12")
+			(class "Default")
+			(node
+				(ref "ATGM336H1")
+				(pin "4")
+				(pinfunction "RX_4")
+				(pintype "free")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_18")
+				(pinfunction "GPIO12_J1_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "/GPIO13")
+			(class "Default")
+			(node
+				(ref "ATGM336H1")
+				(pin "3")
+				(pinfunction "TX_3")
+				(pintype "free")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_19")
+				(pinfunction "GPIO13_J1_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "/GPIO14")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "11")
+				(pinfunction "Pin_11_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_20")
+				(pinfunction "GPIO14_J1_20")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "17")
+			(name "/GPIO16")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "4")
+				(pinfunction "SCL_4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_9")
+				(pinfunction "GPIO16_J1_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "18")
+			(name "/GPIO17")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "5")
+				(pinfunction "SDA_5")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_10")
+				(pinfunction "GPIO17_J1_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "19")
+			(name "/GPIO21")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_18")
+				(pinfunction "GPIO21_J3_18")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "20")
+			(name "/VIN")
+			(class "Default")
+			(node
+				(ref "Mini560")
+				(pin "3")
+				(pinfunction "In+_3")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "VIN-_5")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "VIN-")
+				(pinfunction "VIN-_VIN-")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "21")
+			(name "3V3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "SHT40")
+				(pin "1")
+				(pinfunction "VIN_1")
+				(pintype "free")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_1")
+				(pinfunction "3V3_J1_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_2")
+				(pinfunction "3V3_J1_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "22")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "ATGM336H1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "free")
+			)
+			(node
+				(ref "BMI160")
+				(pin "3")
+				(pinfunction "GND_3")
+				(pintype "power_out")
+			)
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "Mini560")
+				(pin "2")
+				(pinfunction "Out-_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "Mini560")
+				(pin "4")
+				(pinfunction "In-_4")
+				(pintype "power_out")
+			)
+			(node
+				(ref "SHT40")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "free")
+			)
+			(node
+				(ref "U1")
+				(pin "J1_22")
+				(pinfunction "GND_J1_22")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "J3_1")
+				(pinfunction "GND_J3_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "J3_21")
+				(pinfunction "GND_J3_21")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "J3_22")
+				(pinfunction "GND_J3_22")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(U2-PadVIN+)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "VIN+_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "VIN+")
+				(pinfunction "VIN+_VIN+")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(U2-SHIELD-PadSH1)")
+			(class "Default")
+			(node
+				(ref "U2")
+				(pin "SH1")
+				(pinfunction "SHIELD_SH1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "SH2")
+				(pinfunction "SHIELD_SH2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "SH3")
+				(pinfunction "SHIELD_SH3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "SH4")
+				(pinfunction "SHIELD_SH4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "unconnected-(ATGM336H1-PPS-Pad5)")
+			(class "Default")
+			(node
+				(ref "ATGM336H1")
+				(pin "5")
+				(pinfunction "PPS_5")
+				(pintype "free")
+			)
+		)
+		(net
+			(code "26")
+			(name "unconnected-(BMI160-3V3-Pad2)")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "2")
+				(pinfunction "3V3_2")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "27")
+			(name "unconnected-(BMI160-INT2-Pad9)")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "9")
+				(pinfunction "INT2_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "28")
+			(name "unconnected-(BMI160-OCS-Pad8)")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "8")
+				(pinfunction "OCS_8")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "29")
+			(name "unconnected-(BMI160-SCX-Pad11)")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "11")
+				(pinfunction "SCX_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "30")
+			(name "unconnected-(BMI160-SDX-Pad12)")
+			(class "Default")
+			(node
+				(ref "BMI160")
+				(pin "12")
+				(pinfunction "SDX_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(J4-Pin_1-Pad1)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(J4-Pin_3-Pad3)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(J4-Pin_5-Pad5)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(J4-Pin_10-Pad10)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(J4-Pin_12-Pad12)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "12")
+				(pinfunction "Pin_12_12")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(U1-GPIO0-PadJ3_14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_14")
+				(pinfunction "GPIO0_J3_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(U1-GPIO3-PadJ1_13)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J1_13")
+				(pinfunction "GPIO3_J1_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(U1-GPIO35-PadJ3_13)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_13")
+				(pinfunction "GPIO35_J3_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(U1-GPIO36-PadJ3_12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_12")
+				(pinfunction "GPIO36_J3_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(U1-GPIO37-PadJ3_11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_11")
+				(pinfunction "GPIO37_J3_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(U1-GPIO38-PadJ3_10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_10")
+				(pinfunction "GPIO38_J3_10")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(U1-GPIO45-PadJ3_15)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_15")
+				(pinfunction "GPIO45_J3_15")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(U1-GPIO46-PadJ1_14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J1_14")
+				(pinfunction "GPIO46_J1_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(U1-GPIO47-PadJ3_17)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_17")
+				(pinfunction "GPIO47_J3_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(U1-GPIO48-PadJ3_16)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_16")
+				(pinfunction "GPIO48_J3_16")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(U1-MTCK{slash}GPIO39-PadJ3_9)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_9")
+				(pinfunction "MTCK/GPIO39_J3_9")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(U1-MTDI{slash}GPIO41-PadJ3_7)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_7")
+				(pinfunction "MTDI/GPIO41_J3_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(U1-MTDO{slash}GPIO40-PadJ3_8)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_8")
+				(pinfunction "MTDO/GPIO40_J3_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(U1-MTMS{slash}GPIO42-PadJ3_6)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_6")
+				(pinfunction "MTMS/GPIO42_J3_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(U1-RST-PadJ1_3)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J1_3")
+				(pinfunction "RST_J1_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(U1-U0RXD{slash}GPIO44-PadJ3_3)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_3")
+				(pinfunction "U0RXD/GPIO44_J3_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(U1-U0TXD{slash}GPIO43-PadJ3_2)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_2")
+				(pinfunction "U0TXD/GPIO43_J3_2")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "53")
+			(name "unconnected-(U1-USB_D+{slash}GPIO20-PadJ3_19)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_19")
+				(pinfunction "USB_D+/GPIO20_J3_19")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "54")
+			(name "unconnected-(U1-USB_D-{slash}GPIO19-PadJ3_20)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "J3_20")
+				(pinfunction "USB_D-/GPIO19_J3_20")
+				(pintype "bidirectional")
+			)
+		)
+	)
+)
