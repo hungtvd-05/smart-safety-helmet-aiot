@@ -1,0 +1,112 @@
+{
+  "sampling_rate_hz": 50,
+  "window_size": 128,
+  "window_duration_s": 2.56,
+  "tflite_size_kb": 14.49,
+  "recommended_threshold": 0.55,
+  "scaler_mean": [
+    -1.428962504557493,
+    -5.492211975036378,
+    0.7018742470701543,
+    -0.08107573024844388,
+    -0.0913727068488251,
+    0.05100689414142951
+  ],
+  "scaler_std": [
+    5.105033953494909,
+    7.258207603730471,
+    7.1708610994458635,
+    1.3355796305195597,
+    0.88247438171356,
+    1.2122354688224477
+  ],
+  "test_fp32": {
+    "threshold": 0.55,
+    "accuracy": 0.9905,
+    "precision_fall": 0.913,
+    "recall_fall": 1.0,
+    "f1_fall": 0.9545,
+    "specificity": 0.9894,
+    "fpr": 0.0106,
+    "roc_auc": 0.9995,
+    "mcc": 0.9505,
+    "tp": 21,
+    "fn": 0,
+    "fp": 2,
+    "tn": 187
+  },
+  "test_int8": {
+    "threshold": 0.55,
+    "accuracy": 0.9857,
+    "precision_fall": 0.9091,
+    "recall_fall": 0.9524,
+    "f1_fall": 0.9302,
+    "specificity": 0.9894,
+    "fpr": 0.0106,
+    "roc_auc": 0.9995,
+    "mcc": 0.9226,
+    "tp": 20,
+    "fn": 1,
+    "fp": 2,
+    "tn": 187
+  },
+  "test_per_activity_int8": {
+    "fall_backward": {
+      "total": 9,
+      "correct": 9,
+      "accuracy": 1.0,
+      "mean_prob_fall": 0.9388,
+      "max_prob_fall": 0.9883
+    },
+    "fall_forward": {
+      "total": 12,
+      "correct": 11,
+      "accuracy": 0.9167,
+      "mean_prob_fall": 0.9209,
+      "max_prob_fall": 0.9961
+    },
+    "other_bend": {
+      "total": 61,
+      "correct": 61,
+      "accuracy": 1.0,
+      "mean_prob_fall": 0.0523,
+      "max_prob_fall": 0.0898
+    },
+    "other_lie": {
+      "total": 29,
+      "correct": 29,
+      "accuracy": 1.0,
+      "mean_prob_fall": 0.1245,
+      "max_prob_fall": 0.3828
+    },
+    "other_stumble": {
+      "total": 33,
+      "correct": 33,
+      "accuracy": 1.0,
+      "mean_prob_fall": 0.1175,
+      "max_prob_fall": 0.25
+    },
+    "run_normal": {
+      "total": 42,
+      "correct": 40,
+      "accuracy": 0.9524,
+      "mean_prob_fall": 0.1615,
+      "max_prob_fall": 0.6172
+    },
+    "static_real": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "mean_prob_fall": 0.1719,
+      "max_prob_fall": 0.1719
+    },
+    "walk_normal": {
+      "total": 23,
+      "correct": 23,
+      "accuracy": 1.0,
+      "mean_prob_fall": 0.0406,
+      "max_prob_fall": 0.0586
+    }
+  },
+  "training_time_s": 14.8
+}
