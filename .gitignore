@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Generated HTML / local reports
+ml/fall_dataset_report.html
+*.log
+
+# Android / Gradle / Kotlin
+mobile_app/ble_imu_collector/.gradle/
+mobile_app/ble_imu_collector/.kotlin/
+mobile_app/ble_imu_collector/build/
+mobile_app/ble_imu_collector/app/build/
+mobile_app/ble_imu_collector/local.properties
+*.apk
+*.aab
+*.iml
+
+# KiCad backups & temporary lock files
+hardware/kicad/.history/
+hardware/kicad/_restore_backup_*/
+hardware/kicad/*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.lck
+fp-info-cache
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*~
