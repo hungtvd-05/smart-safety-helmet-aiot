@@ -9,6 +9,12 @@
 
 An end-to-end, **100% offline Edge AIoT Smart Safety Helmet** designed for construction and industrial workers. The system runs a quantized **1D-CNN TinyML model (`FallNet_Tiny_50Hz`)** directly on an **ESP32-S3** to detect falls in real time, monitors helmet temperature/humidity (`SHT40`), battery state (`INA219`), and GPS/BDS location (`ATGM336H`), provides local PWM alarm + SOS/Cancel physical controls, and streams 41-byte binary packets via **ESP-NOW** to an **ESP8266 multi-node gateway** and a **Streamlit + Leaflet.js real-time monitoring dashboard**.
 
+<p align="center">
+  <img src="docs/images/helmet_prototype.jpg" alt="Assembled Smart Safety Helmet Prototype" width="560" />
+  <br/>
+  <em>Assembled Smart Safety Helmet prototype: ESP32-S3 + custom 1-layer KiCad PCB + BMI160/SHT40/INA219/ATGM336H housed in a 3D-printed PETG enclosure.</em>
+</p>
+
 ---
 
 ## System Architecture (3-Tier Offline AIoT)
@@ -87,7 +93,7 @@ smart-safety-helmet-aiot/
 │   ├── requirements.txt
 │   └── app.py                             # Real-time Streamlit monitoring application
 └── docs/
-    └── images/                            # Training evaluation plots & live dashboard screenshots
+    └── images/                            # Hardware prototype photo, training plots & live dashboard screenshots
 ```
 
 ---
